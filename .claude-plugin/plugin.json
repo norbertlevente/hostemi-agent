@@ -1,7 +1,7 @@
 {
   "name": "hostemi",
   "displayName": "Hostemi: AI Short-Term Rental Manager",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage your short-term rental directly in Claude: set prices and rules, build your website, manage guests and answer messages. Works with Airbnb, Booking.com, Vrbo, Expedia, Agoda, Trip.com and more.",
   "author": {
     "name": "Hostemi",
@@ -28,5 +28,5 @@
     "guest-messages",
     "booking-website"
   ],
-  "icon": "https://raw.githubusercontent.com/norbertlevente/hostemi-agent/main/assets/logo-transparent.png"
+  "icon": "https://hostemi.com/icon-512-transparent.png"
 }

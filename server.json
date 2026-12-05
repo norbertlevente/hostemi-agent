@@ -3,7 +3,7 @@
   "name": "com.hostemi/hostemi",
   "title": "Hostemi: AI Short-Term Rental Manager",
   "description": "Manage your short-term rental with AI: prices, calendar, bookings and guests on every platform.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://hostemi.com/docs/mcp",
   "repository": {
     "url": "https://github.com/norbertlevente/hostemi-agent",
@@ -11,7 +11,7 @@
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/norbertlevente/hostemi-agent/main/assets/logo-transparent.png",
+      "src": "https://hostemi.com/icon-512-transparent.png",
       "mimeType": "image/png",
       "sizes": ["512x512"]
     }
