@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hostemi",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run your vacation rental by asking: see your calendar, change prices and minimum stays (sent to your connected platforms as each one's sync setting allows), block dates, manage bookings, draft replies to guests, edit your booking website and read your results. Changes that guests or platforms see are shown to you first.",
   "author": {
     "name": "Kiss Industries",

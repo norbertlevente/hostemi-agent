@@ -1,0 +1,17 @@
+{
+  "name": "hostemi-agent",
+  "owner": {
+    "name": "Kiss Industries",
+    "email": "hello@hostemi.com"
+  },
+  "metadata": {
+    "description": "Hostemi (hostemi.com): manage your short-term rental from Cursor."
+  },
+  "plugins": [
+    {
+      "name": "hostemi",
+      "source": "plugins/hostemi-cursor",
+      "description": "Manage your short-term rental directly in Cursor: set prices and rules, build your website, manage guests and answer messages. Works with Airbnb, Booking, Vrbo, Expedia, Agoda and other platforms."
+    }
+  ]
+}

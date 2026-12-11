@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Use when the user has just installed or connected Hostemi or asks how to start.
+description: Use when the user has just added or connected Hostemi or asks how to start.
 ---
 
 # Get started
@@ -20,8 +20,8 @@ What you do here
 
 ## Steps
 
-1. **Check the connection.** Call `get_context`. If the client shows a sign-in prompt, ask the user to sign in there and retry once they finish.
-2. **Show the account and what needs attention.** Give the account name if available, the listing names and the platforms for each listing. If `data.listings` is empty, call `get_add_listing_link` and give its `data.url` so the user can add a listing in Hostemi. If any item in `data.attention` needs action today or blocks their request, name one. Give the approval setting from `data.approval.name` and explain that changes guests or platforms would see start as previews for the user to approve.
-3. **Offer a first task.** For a setup-only request with a listing, offer to show the next two weeks of the calendar or review prices for the season. If `data.canChange` is false, state that the connection can only read. Otherwise also offer to draft a guest reply.
+1. **Check the connection.** Call `get_context`. If the client asks the user to connect their Hostemi account, ask them to finish that, then retry.
+2. **Show the account and what needs attention.** Give the account name if available, the listing names and the platforms for each listing. If the result has no listings, call `get_add_listing_link` and give the link it returns so the user can add a listing in Hostemi. If any item in the `attention` list needs action today or blocks their request, name one. Give the name of the approval mode from the result and explain that changes guests or platforms would see start as previews for the user to approve.
+3. **Offer a first task.** If the user only asked how to start and has a listing, offer to show the next two weeks of the calendar or review prices for the season. If `canChange` is false in the result, state that the connection can only read. Otherwise also offer to draft a guest reply.
 
 Use the hostemi skill for the task the user picks and the pricing-strategy skill when they ask what to charge/price.

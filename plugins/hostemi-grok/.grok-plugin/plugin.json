@@ -1,0 +1,19 @@
+{
+  "name": "hostemi",
+  "version": "1.0.2",
+  "description": "Manage your short-term rental directly in Grok Build: set prices and rules, build your website, manage guests and answer messages. Works with Airbnb, Booking, Vrbo, Expedia, Agoda and other platforms. Sign in with your Hostemi account on first connect.",
+  "author": {
+    "name": "Hostemi",
+    "email": "hello@hostemi.com",
+    "url": "https://hostemi.com"
+  },
+  "homepage": "https://hostemi.com",
+  "repository": "https://github.com/norbertlevente/hostemi-agent",
+  "license": "MIT",
+  "keywords": [
+    "hostemi",
+    "hostemi.com",
+    "hostemi rentals",
+    "hostemi mcp"
+  ]
+}
