@@ -1,5 +1,7 @@
 # Hostemi: AI Short-Term Rental Manager
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-norbertlevente-hostemi-agent-d4bb1293/badge.svg)](https://www.tensorblock.co/mcp/servers/github-norbertlevente-hostemi-agent-d4bb1293)
+
 With Hostemi you can manage your short-term rental properties directly in Claude.
 
 Hostemi connects your listings on Airbnb, Booking.com, Vrbo, Expedia, Agoda, Trip.com, Szállás.hu and your own direct booking website, so you can run all of them from one Claude chat.
